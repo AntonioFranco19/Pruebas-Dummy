@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dummy", "Dummy\Dummy.csproj", "{D9002533-F452-4064-A147-8A90F2B8903E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dummy.Core", "Dummy.Core\Dummy.Core.csproj", "{FD38736C-CA1F-4529-8C46-3D130D32F384}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DummyTest", "DummyTest\DummyTest.csproj", "{24F46236-97E2-4B44-920A-DD4B9ACCC9E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9002533-F452-4064-A147-8A90F2B8903E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9002533-F452-4064-A147-8A90F2B8903E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9002533-F452-4064-A147-8A90F2B8903E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9002533-F452-4064-A147-8A90F2B8903E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD38736C-CA1F-4529-8C46-3D130D32F384}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD38736C-CA1F-4529-8C46-3D130D32F384}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD38736C-CA1F-4529-8C46-3D130D32F384}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD38736C-CA1F-4529-8C46-3D130D32F384}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24F46236-97E2-4B44-920A-DD4B9ACCC9E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24F46236-97E2-4B44-920A-DD4B9ACCC9E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24F46236-97E2-4B44-920A-DD4B9ACCC9E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24F46236-97E2-4B44-920A-DD4B9ACCC9E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
